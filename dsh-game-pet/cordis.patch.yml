@@ -1,0 +1,5 @@
+# Bundle patch: inserts the Game Pet host half into the profile.
+- insert:
+    - id: game-pet
+      name: dsh-game-pet
+      config: {}

@@ -1,0 +1,23 @@
+# 会话 cookie，绝不入库
+cookie.txt
+
+# 壳的编译产物
+shell/build/
+shell/data/
+
+# WebView2 SDK 二进制：用 tools/fetch-webview2.ps1 拉取
+shell/lib/*.dll
+
+# 运行时产物
+*.log
+*.jpg.tmp
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# 编辑器
+.vs/
+.vscode/
+*.user

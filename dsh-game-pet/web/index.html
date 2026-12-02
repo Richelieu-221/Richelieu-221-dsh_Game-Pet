@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Pet</title>
+  <link rel="stylesheet" href="/game-pet/assets/panel.css">
+</head>
+<body>
+  <div id="app" data-state="idle">
+    <header>
+      <img id="avatar" class="avatar" src="/game-pet/assets/pet-idle.png" alt="">
+      <div class="who">
+        <div class="name">军师</div>
+        <div class="meta" id="meta">正在等待画面…</div>
+      </div>
+      <div class="tools">
+        <button id="recapture" type="button" title="重新截一张（Ctrl+Alt+G）">重拍</button>
+        <button id="close" type="button" title="关闭（Esc）">×</button>
+      </div>
+    </header>
+
+    <main id="feed" aria-live="polite"></main>
+
+    <footer>
+      <textarea id="q" rows="1" placeholder="问点什么？Enter 发送，Shift+Enter 换行"></textarea>
+      <button id="send" type="button">问</button>
+    </footer>
+  </div>
+
+  <div id="hint" class="hint" hidden></div>
+
+  <script src="/game-pet/assets/panel.js"></script>
+</body>
+</html>

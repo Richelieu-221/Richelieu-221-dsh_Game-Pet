@@ -1,0 +1,25 @@
+{
+  "name": "dsh-game-pet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Floating game-companion pet: captures the game window and answers with a screenshot-aware model call.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "prompt.md",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "web/"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
